@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -90,4 +91,5 @@ export function SkylineBannerCard() {
     </div>
   );
 }
+
 

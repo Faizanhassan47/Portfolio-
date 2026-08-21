@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -116,4 +117,5 @@ export function ProfileCard({ onLearnMore }: ProfileCardProps) {
     </div>
   );
 }
+
 

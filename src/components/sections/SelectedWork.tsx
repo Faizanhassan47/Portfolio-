@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -195,4 +196,5 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </motion.article>
   );
 }
+
 

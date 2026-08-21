@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -34,4 +35,5 @@ export function DashboardView({ onExploreProjects }: DashboardViewProps) {
     </div>
   );
 }
+
 

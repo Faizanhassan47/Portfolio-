@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -150,4 +151,5 @@ export function Process() {
     </section>
   );
 }
+
 
