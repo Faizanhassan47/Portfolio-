@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+
 import { personalInfo } from "@/data/experience";
 
 export function Chapter08Contact() {

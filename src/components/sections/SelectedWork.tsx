@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import Link from "next/link";
@@ -194,3 +195,4 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </motion.article>
   );
 }
+

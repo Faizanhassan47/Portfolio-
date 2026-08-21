@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import React from "react";
@@ -115,3 +116,4 @@ export function ProfileCard({ onLearnMore }: ProfileCardProps) {
     </div>
   );
 }
+

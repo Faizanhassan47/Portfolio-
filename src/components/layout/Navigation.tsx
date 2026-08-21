@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Menu } from "lucide-react";
 import { MobileMenu } from "./MobileMenu";
-import { MagneticButton } from "../ui/MagneticButton";
 
 export function Navigation() {
   const [scrolled, setScrolled] = useState(false);

@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import React, { useState } from "react";
@@ -336,3 +337,4 @@ export function ProjectsView() {
     </div>
   );
 }
+

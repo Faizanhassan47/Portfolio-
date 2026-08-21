@@ -40,7 +40,7 @@ export function Chapter04DeveloperLab() {
             className="md:col-span-2 lg:col-span-4 bg-[#FF4D1C] p-8 flex items-center justify-center text-center"
           >
             <h3 className="text-2xl md:text-3xl font-serif-italic text-[#090909] leading-tight max-w-lg">
-              "Understand the problem before choosing the technology."
+              &quot;Understand the problem before choosing the technology.&quot;
             </h3>
           </motion.div>
 
@@ -116,7 +116,7 @@ export function Chapter04DeveloperLab() {
             
             <div className="p-4 bg-[#FF4D1C]/10 border border-[#FF4D1C]/20 rounded-lg">
               <p className="text-[#F1EFE8] text-sm">
-                <span className="font-bold text-[#FF4D1C]">Availability:</span> Open for selected freelance and remote opportunities. Let's discuss your project requirements.
+                <span className="font-bold text-[#FF4D1C]">Availability:</span> Open for selected freelance and remote opportunities. Let&apos;s discuss your project requirements.
               </p>
             </div>
           </motion.div>

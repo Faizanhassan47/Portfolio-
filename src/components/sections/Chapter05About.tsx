@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+
 
 export function Chapter05About() {
   return (
@@ -36,10 +36,10 @@ export function Chapter05About() {
 
             <div className="flex flex-col gap-8 text-lg text-[#92928D] leading-relaxed max-w-2xl font-sans">
               <p>
-                I'm Muhammad Faizan, a full-stack developer based in Pakistan. I build web applications, mobile products and enterprise systems using React, React Native, Node.js and modern database technologies.
+                I&apos;m Muhammad Faizan, a full-stack developer based in Pakistan. I build web applications, mobile products and enterprise systems using React, React Native, Node.js and modern database technologies.
               </p>
               <p>
-                I'm especially interested in projects involving real operational challenges—permissions, reporting, offline workflows, system integrations and complicated business processes.
+                I&apos;m especially interested in projects involving real operational challenges—permissions, reporting, offline workflows, system integrations and complicated business processes.
               </p>
               <p>
                 I care about reliable code, understandable interfaces and products that continue improving after the first version is shipped. Built with curiosity, code and a lot of problem-solving.

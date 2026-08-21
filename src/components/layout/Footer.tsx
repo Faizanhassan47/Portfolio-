@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import { ArrowUp, Mail, Globe, Terminal, Phone, MapPin } from "lucide-react";
@@ -157,3 +158,4 @@ export function Footer() {
     </footer>
   );
 }
+

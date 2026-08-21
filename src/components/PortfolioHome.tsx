@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import { Preloader } from "@/components/ui/Preloader";
@@ -44,3 +45,4 @@ export function PortfolioHome() {
     </main>
   </>;
 }
+

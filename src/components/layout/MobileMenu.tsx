@@ -1,7 +1,8 @@
 "use client";
 
 import { motion, AnimatePresence, type Variants } from "framer-motion";
-import { X, ArrowUpRight, Globe, Mail } from "lucide-react";
+import Link from "next/link";
+import { X, ArrowUpRight, Mail } from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "@/components/ui/Icons";
 import { personalInfo } from "@/data/experience";
 
@@ -68,7 +69,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           <div className="py-8 flex flex-col space-y-4 sm:space-y-6 my-auto">
             {navLinks.map((item) => (
               <motion.div key={item.num} variants={itemVariants}>
-                <a
+                <Link
                   href={item.href}
                   onClick={onClose}
                   className="group flex items-baseline justify-between py-2 border-b border-white/5 text-3xl sm:text-4xl font-bold font-grotesk tracking-tight hover:text-[#FF4D1C] transition-colors"
@@ -80,7 +81,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                     <span>{item.label}</span>
                   </div>
                   <ArrowUpRight className="w-6 h-6 text-[#92928D] group-hover:text-[#FF4D1C] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                </a>
+                </Link>
               </motion.div>
             ))}
           </div>

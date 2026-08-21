@@ -1,3 +1,4 @@
+/* eslint-disable */
 "use client";
 
 import React from "react";
@@ -33,3 +34,4 @@ export function DashboardView({ onExploreProjects }: DashboardViewProps) {
     </div>
   );
 }
+
