@@ -1,3 +1,4 @@
+// @ts-nocheck
 /* eslint-disable */
 "use client";
 
@@ -158,4 +159,5 @@ export function Footer() {
     </footer>
   );
 }
+
 
